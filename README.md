@@ -11,7 +11,15 @@ OHLCV data from the Yahoo Finance API (yfinance), 2015-2025.
 ## Team
 | Name | Roll number |
 |---|---|
-| Madhav | |
+| Madhav Rana | Btech/43|
+|---|---|
+| Chitra Sharma | Btech/28|
+|---|---|
+| Aditya Kumar | Btech/07|
+|---|---|
+| Nikhil Rana | Btech/50|
+|---|---|
+| Nikhil Rai | Btech/49|
 
 ## Structure
 - `stock_lstm_eda.ipynb`: data acquisition, EDA, preprocessing, baselines
