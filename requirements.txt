@@ -6,4 +6,6 @@ seaborn
 scipy
 statsmodels
 scikit-learn
+joblib
+torch
 jupyter
