@@ -9,10 +9,10 @@ We predict next-day price direction for five NIFTY 50 stocks (Reliance, HDFC Ban
 | Name | Roll number | Part |
 |---|---|---|
 | Madhav Rana | BTech/43 | Part 1: pipeline, baselines, live prediction |
-| Chitra Sharma | BTech/28 | Part 2: LSTM and GRU |
+| Nikhil Rai | BTech/49 | Part 2: LSTM and GRU |
 | Aditya Kumar | BTech/07 | Part 3: Transformer |
 | Nikhil Rana | BTech/50 | Part 4: test evaluation and backtest |
-| Nikhil Rai | BTech/49 | Part 4: report and presentation |
+| Chitra Sharma | BTech/28 | Part 4: report and presentation |
 
 ## Repository structure
 
